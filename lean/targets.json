@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261210-093636-BC76-HageleRefinedBMV84ProductAllDimensions",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $d$ be any positive integer, and let $A,B\\in M_d(\\mathbb C)$ be positive semidefinite, including singular matrices. Let $\\mathcal W_{8,4}$ consist of all $\\binom{12}{4}=495$ ordered words with eight copies of the first letter and four copies of the second. For $w\\in\\mathcal W_{8,4}$, write $w(A,B)$ for the matrix product in the order prescribed by $w$.\n\nDoes the following inequality hold for every such $d,A,B$?\n$$\n\\operatorname{Tr}\\bigl((A^2B)^4\\bigr)\n\\le \\frac{1}{495}\\sum_{w\\in\\mathcal W_{8,4}}\\operatorname{Tr}\\bigl(w(A,B)\\bigr).\n$$\n\nHere $\\operatorname{Tr}$ is the ordinary matrix trace. Reversing the letters conjugates the trace and permutes the words, so the sum is real. Cyclicity of trace gives $\\operatorname{Tr}((A^2B)^4)=\\operatorname{Tr}((ABA)^4)$, which is real because $ABA$ is Hermitian. The Lean statement takes real parts and clears the denominator $495$.",
+          "title": "The refined Bessis–Moussa–Villani product lower bound at (8,4) in all finite dimensions",
+          "value": "At this bidegree the balanced product has the integer power A². The comparison tests whether its fourth trace power bounds the full ordered word average from below. Lemma 2 then yields the exponential lower bound at the same bidegree."
+        },
+        "zh": {
+          "statement": "设 $d$ 为任意正整数，$A,B\\in M_d(\\mathbb C)$ 为半正定矩阵，允许奇异。令 $\\mathcal W_{8,4}$ 为由八个第一种字母和四个第二种字母组成的全部 $\\binom{12}{4}=495$ 个有序字。对每个 $w\\in\\mathcal W_{8,4}$，记 $w(A,B)$ 为按字母顺序得到的矩阵乘积。\n\n对所有这样的 $d,A,B$，下式是否成立？\n$$\n\\operatorname{Tr}\\bigl((A^2B)^4\\bigr)\n\\le \\frac{1}{495}\\sum_{w\\in\\mathcal W_{8,4}}\\operatorname{Tr}\\bigl(w(A,B)\\bigr).\n$$\n\n这里 $\\operatorname{Tr}$ 是通常的矩阵迹。反转字母顺序会使迹取复共轭，并置换整个字集，因此迹之和为实数。由迹的循环性，$\\operatorname{Tr}((A^2B)^4)=\\operatorname{Tr}((ABA)^4)$，而 $ABA$ 为厄米矩阵，所以该迹为实数。Lean 命题取迹的实部并消去分母 $495$。",
+          "title": "精细 Bessis–Moussa–Villani 猜想的 (8,4) 乘积迹下界（任意有限维）",
+          "value": "在此重数下，均匀交替乘积只涉及矩阵整数次幂 A²。问题是该乘积四次幂的迹能否为全部有序字的平均迹给出下界。由引理 2 可进一步得到同一重数的指数迹下界。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Daniel Hägele"
+        ],
+        "locator": "arXiv:2611.00129v1, §1, p. 2, (Eₙ,ₘ) at (n,m) = (8,4), and Theorem 2. See also §2, p. 3, Lemma 2.",
+        "path": "README.md",
+        "prior_credit": "Daniel Hägele formulated the stronger product comparison and proved it at (8,4) for dimensions at most two in Theorem 2. The TrureTuring contributors proved it for every finite dimension, including singular inputs, in RefinedBMV.product_bound84.",
+        "revision": "763593b5c2a6d294d4a4e17abf870323d1bb78bd",
+        "sha256": "cbc1987b25b9b014c52358f518f639ffaf9e26902611128b86bc49d0eecf7f63"
+      },
+      "state": "preparing",
+      "target_digest": "08bc05aae6d207098dd37e40b2a289ab1bcd42266fb67e6e0311d51e77bbde34"
+    }
+  }
 }
