@@ -1,4 +1,4 @@
-# The refined Bessis–Moussa–Villani product lower bound at (8,4) in all finite dimensions
+# The refined Bessis–Moussa–Villani product trace lower bound for eight copies of the first factor and four of the second in all finite dimensions
 
 ## Original statement
 
@@ -14,7 +14,7 @@ Here $\operatorname{Tr}$ is the ordinary matrix trace. Reversing the letters con
 
 ## Source or original work
 
-Daniel Hägele, arXiv preprint 2611.00129 version one, October 29, 2026. Page two, Section One, states the general product trace comparison. This manuscript specializes it to eight copies of the first factor and four of the second. Theorem Two on that page proves this case in dimensions at most two. Page three, Section Two, Lemma Two derives the corresponding exponential trace lower bound.
+Daniel Hägele, arXiv preprint 2611.00129 version one, October 29, 2026. Page two, Section One, formulates the product trace comparison for general multiplicities. This entry takes eight copies of the first factor and four of the second. Theorem Two on page two proves this specialization for dimensions one and two. Page three, Section Two, Lemma Two derives the exponential trace lower bound from the product comparison. A separate original question for the product comparison at these multiplicities remains undocumented.
 
 ## Definitions and assumptions
 
@@ -24,11 +24,15 @@ The dimension is any positive integer and both matrices are complex positive sem
 
 Authors: Daniel Hägele
 
-Location: Hägele, arXiv 2611.00129 version one. Page two, Section One, general product trace comparison specialized in this manuscript to eight copies of the first factor and four of the second. See Theorem Two on page two for the partial proof and Lemma Two on page three for the passage to the exponential lower bound.
+Location: Hägele, arXiv preprint 2611.00129 version one. Page two, Section One, gives the general product trace comparison. This entry takes eight copies of the first factor and four of the second. Theorem Two on page two gives the proof for dimensions one and two. Page three, Section Two, Lemma Two gives the exponential consequence. A separately posed original question for the product comparison at these multiplicities remains undocumented.
 
-Daniel Hägele states the general product trace comparison and proves the case recorded here for dimensions at most two in Theorem Two. Trureturing contributors give a Lean proof covering arbitrary finite dimension, including singular complex positive semidefinite factors.
+Daniel Hägele formulates the general product trace comparison and proves this specialization for dimensions one and two in Theorem Two. The Trureturing contributors give the proof for all finite dimensions in the fixed Lean file at lines 504 through 528, including complex singular positive semidefinite factors.
 
-Previous manuscript commit: `763593b5c2a6d294d4a4e17abf870323d1bb78bd`
+Previous manuscript commit: `03e8d50678b89a2e1c5d1741a7b3df0c24d0aaff`
+
+## 中文题名
+
+第一因子出现八次、第二因子出现四次的精细 Bessis–Moussa–Villani 乘积迹下界（任意有限维）
 
 ## 中文题面
 
@@ -44,7 +48,7 @@ $$
 
 ## 中文来源说明
 
-Daniel Hägele，arXiv 预印本 2611.00129 第一版，2026 年 10 月 29 日。第 2 页第一节给出一般乘积迹比较，本稿取第一个因子出现八次、第二个因子出现四次的情形。同页定理二证明该情形在维数至多为二时成立。第 3 页第二节引理二由此推出相应的指数迹下界。
+Daniel Hägele，arXiv 预印本 2611.00129 第一版，2026 年 10 月 29 日。第 2 页第一节陈述一般重数的乘积迹比较，本条目取第一因子出现八次、第二因子出现四次。同页定理二证明维数为一或二时的该特例。第 3 页第二节引理二由乘积迹比较推出指数迹下界。这组重数下的乘积迹比较仍缺少独立原始提问的文献记录。
 
 ## Mathematical value
 
