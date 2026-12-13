@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one and a zero first count are admitted. The positivity condition excludes a zero second count, which would make the exponent undefined.",
+      "clause": "domain",
+      "conclusion": "The comparison must hold for each admitted pair of matrices and each admitted choice of counts, in any positive finite dimension.",
+      "definitions": "Each matrix is indexed by the same finite set for rows and columns, with complex entries. Positive semidefiniteness is the matrix predicate in Mathlib.",
+      "dependencies": "The spectral theorem supplies a unitary diagonalization with nonnegative real eigenvalues for every first factor under consideration.",
+      "hypotheses": "Both factors are positive semidefinite. The later unitary and diagonal hypotheses give a spectral representation of the first factor for forming its power.",
+      "nonvacuity": "At any positive dimension the two identity factors satisfy both positivity hypotheses and admit the identity eigenbasis with all eigenvalues one.",
+      "quantifiers": "The Lean binders range over every positive natural dimension, every natural first count, every positive natural second count, and every pair of matrices of the given size.",
+      "scope_and_credit": "Hägele states the positive semidefinite hypotheses on page two for the general product comparison. The pinned result is a partial result at fixed counts.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If either count is zero there is one word using only the other letter. With both counts zero there is one empty word, evaluated as the identity.",
+      "clause": "ordered-words",
+      "conclusion": "Each admissible word occurs once in the trace sum, so division by the number of ways to choose second-letter positions gives the required arithmetic mean.",
+      "definitions": "The recursive cases split words by the first letter, and the evaluation substitutes the first matrix for true and the second for false, multiplying in word order.",
+      "dependencies": "The two nonempty recursive branches have distinct initial letters. The binomial coefficient counts the words by choosing the positions of the second letter.",
+      "hypotheses": "Word formation requires only the two counts. Evaluation requires two square matrices of the same size. Positivity is imposed by the enclosing comparison.",
+      "nonvacuity": "Putting every first letter before every second letter supplies an admissible word for each pair of counts, including when the first count is zero.",
+      "quantifiers": "For any two natural counts, the enumeration includes every word having exactly that many copies of its first and second letters.",
+      "scope_and_credit": "The ordered word mean is defined by Hägele on page two using the sum of all words. The fixed count of four hundred and ninety-five applies to the cited special case.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero eigenvalue gives zero at a positive exponent and one at a zero exponent. This includes singular inputs and the zero first count.",
+      "clause": "spectral-power",
+      "conclusion": "The constructed power is used as the left factor of the product with the second matrix, and the product is raised to the integer second count.",
+      "definitions": "The power is obtained by taking the real power of every diagonal eigenvalue and conjugating the resulting diagonal matrix by the same unitary matrix.",
+      "dependencies": "The spectral theorem gives existence and basis independence of this operation. The division of the counts is in the real numbers and the scalar power is Mathlib’s real power.",
+      "hypotheses": "The target requires both unitary inverse identities, nonnegative eigenvalues, and the diagonalization equality for the first matrix. The second count is positive.",
+      "nonvacuity": "A unitary eigenbasis exists for each positive semidefinite first factor, so the diagonalization premises leave every intended first factor in scope.",
+      "quantifiers": "For every admissible first factor, the comparison is required for any unitary eigenbasis and any nonnegative eigenvalue list representing that factor.",
+      "scope_and_credit": "Hägele specifies a spectral power on page two and uses zero to the zeroth power equal to one on page four. The pinned eight and four case uses the square of the first factor.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The cyclic trace argument uses products of matrices and works when the first factor has zero eigenvalues. It also holds when the spectral exponent is zero.",
+      "clause": "real-traces",
+      "conclusion": "Reversal pairs conjugate word traces and makes their sum real. Cyclicity gives the same product trace as the power of the positive semidefinite sandwich.",
+      "definitions": "The Lean trace sum takes the real part of each ordinary matrix trace. The product side takes the real part of the trace after the full matrix power.",
+      "dependencies": "The justification uses conjugate transpose of an ordered product, linearity of real parts, spectral multiplication of half powers, and cyclicity of ordinary trace.",
+      "hypotheses": "The two factors are Hermitian because they are positive semidefinite. The spectral power formed with half the ratio is also Hermitian.",
+      "nonvacuity": "For identity factors each word and the product power have trace equal to the dimension, giving a real comparison with equality.",
+      "quantifiers": "The trace identifications apply to each pair of admissible matrices and every pair of counts in the frozen comparison.",
+      "scope_and_credit": "Taking real parts represents the ordinary trace comparison stated by Hägele. The observation applies at general counts, including the eight and four example.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero first count the comparison is equality because every word reduces to a power of the second factor. Dimension one and singular factors are also in scope.",
+      "clause": "lower-bound",
+      "conclusion": "Dividing by the positive binomial coefficient gives the manuscript direction. The mean word trace is greater than or equal to the trace of the powered product.",
+      "definitions": "The left side of the Lean inequality is the real trace of the powered product times the number of words. The right side is the sum of real word traces.",
+      "dependencies": "The comparison needs the exact word count, the spectral definition of the first matrix power and the two real trace identifications.",
+      "hypotheses": "The same size, positivity, and spectral hypotheses from the previous clauses govern both expressions, with a positive second count.",
+      "nonvacuity": "Identity factors give equality for every allowed dimension and count pair. The positive binomial word count makes the division valid.",
+      "quantifiers": "The inequality is asserted for every admissible dimension, multiplicity pair, pair of positive semidefinite factors, and representing unitary eigendecomposition.",
+      "scope_and_credit": "The general claim comes from Hägele’s section one product comparison. His Theorem Two and the pinned eight and four theorem establish only their stated cases.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e00b04ce059457a9a4ab0545d8a7e37a95cbc35868000cb2eae2ea286074f41e",
+  "repository": "lean4human/L4H-20261210-093636-BC76-HageleRefinedBMV84ProductAllDimensions",
+  "reviewer_operation": "site-review-DXxTH3sLad7pTWvww2Vzz2SfY27zTp-GBPmcRw0QsHw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Hägele’s first arXiv version defines the ordered word mean and states the stronger product comparison on page two. The clauses cover all matrix and count quantifiers, positivity, the complete enumeration and normalization, the spectral power, reality of both traces and the inequality direction. Page four supplies the zero exponent convention, and page three identifies the separate exponential consequence. Theorem Two and the pinned eight and four proof leave the general comparison open in the supplied evidence.",
+  "source_digest": "319c9c28d6b3b20e6f597328a2ccf41074cea6c878424e2d8ad54aea5b3f3d40",
+  "target_id": "proposition"
+}
