@@ -28,7 +28,7 @@ Location: Section 1, printed and PDF page 2, general product trace comparison.
 
 Daniel Hägele proves several low degree and low dimension cases. Trureturing verifies the two multiplicities eight and four in arbitrary dimensions.
 
-Previous manuscript commit: `4a610d2a8cbc9efe6a50d6567fd978f9c30978da`
+Previous manuscript commit: `34ff0fd02b939a464bcdd76b72595c4c07166d68`
 
 ## 中文题名
 
@@ -56,11 +56,11 @@ Daniel Hägele，arXiv:2611.00129v1，2026 年 10 月 29 日，第 2 页第 1 �
 
 ## Mathematical value
 
-The regularly spaced product is the square of the first factor times the second. The trace of its fourth power bounds the full ordered word trace average from below, even for singular positive semidefinite factors. Lemma Two yields the exponential lower bound at the same multiplicities by using exponentials of Hermitian matrices.
+The question concerns the product-trace bound for general multiplicities and arbitrary finite dimension. For eight copies of the first factor and four of the second, a fixed formal proof establishes the lower bound for arbitrary finite dimension, including singular positive semidefinite factors. Hägele's Lemma 2 gives the exponential trace bound at those same multiplicities.
 
 ## 中文价值说明
 
-均匀排列的乘积是第一个因子的平方乘以第二个因子。其四次幂的迹给出全部有序字的平均迹的下界，也适用于奇异的半正定因子。将厄米矩阵的指数代入乘积迹比较，引理二给出同一重数的指数迹下界。
+原问涉及一般重数和任意有限维数的乘积迹下界。固定形式化结果已证明第一个因子八份、第二个因子四份的有限维情形，也涵盖奇异的半正定因子。Hägele 的引理 2 可据此推出同一重数的指数迹下界。
 
 [Portal preparation and Lean input](lean/preparation/portal-publication/README.md)
 
