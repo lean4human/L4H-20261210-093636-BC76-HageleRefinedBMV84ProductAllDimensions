@@ -24,6 +24,30 @@
           "value": "原问涉及一般重数和任意有限维数的乘积迹下界。固定形式化结果已证明第一个因子八份、第二个因子四份的有限维情形，也涵盖奇异的半正定因子。Hägele 的引理 2 可据此推出同一重数的指数迹下界。"
         }
       },
+      "review": {
+        "boundary_cases": "A zero first count gives equality, including at zero eigenvalues under the zero exponent convention. A positive second count makes the exponent defined. Singular factors and dimension one are included.",
+        "correspondence": {
+          "conclusion": "The trace of the power of the evenly spaced product is bounded above by the mean ordinary trace of all two-letter orderings. Lean takes real parts and multiplies by the positive word count.",
+          "correspondence": "Exact letter counts specify the same words on each side of the formalization. Reversal makes the word trace sum real, cyclicity makes the product trace real, and the binomial normalization restores the mean.",
+          "definitions": "The Boolean words enumerate the two letter counts and evaluate them as ordered matrix products. The Lean spectral construction raises each nonnegative eigenvalue to the real ratio of the two counts.",
+          "hypotheses": "The dimension is positive, the first count is nonnegative, the second count is positive, and the two factors are complex positive semidefinite matrices of the same size. The eigenbasis represents the first factor.",
+          "reviewer": "site-review-DXxTH3sLad7pTWvww2Vzz2SfY27zTp-GBPmcRw0QsHw",
+          "scope": "The claim ranges over all admissible counts and positive finite dimensions. The pinned result with eight first factors and four second factors and the corresponding exponential implication have that fixed multiplicity scope.",
+          "source_statement": "Page two, section one of Daniel Hägele’s first arXiv version defines the mean of ordered word traces and states the stronger product trace comparison. Theorem Two gives partial cases."
+        },
+        "dependencies": "The correspondence uses the finite dimensional spectral theorem, positivity of the binomial word count, conjugation of the trace under reversal, and cyclicity of the trace. The exponential corollary uses Hägele’s Lemma Two.",
+        "domains": "Natural numbers encode the dimension and the two counts, with strict positivity for the dimension and second count. Matrices use complex entries and an index set with the specified finite cardinality.",
+        "evidence": {
+          "audit_sha256": "d6ddde6908e72c73d0dd6d48e13d3d0531de7e30a9717e23fbecf312cfb38e9e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e00b04ce059457a9a4ab0545d8a7e37a95cbc35868000cb2eae2ea286074f41e"
+        },
+        "nonvacuity": "Each positive dimension admits the identity matrix as a positive semidefinite factor and a unitary spectral basis. The word set has at least one element for every permissible pair of counts.",
+        "preparer": "site-publication-f800198c2ade9f557092f1cd0d9a9612dc0684b6",
+        "reviewer": "site-review-DXxTH3sLad7pTWvww2Vzz2SfY27zTp-GBPmcRw0QsHw",
+        "source_sha256": "319c9c28d6b3b20e6f597328a2ccf41074cea6c878424e2d8ad54aea5b3f3d40",
+        "target_digest": "1ad572899b8ddefacfaa6efef14ac18405852debabc8f633d4d4913a6001fd87"
+      },
       "source": {
         "authors": [
           "Daniel Hägele"
@@ -34,7 +58,7 @@
         "revision": "f800198c2ade9f557092f1cd0d9a9612dc0684b6",
         "sha256": "319c9c28d6b3b20e6f597328a2ccf41074cea6c878424e2d8ad54aea5b3f3d40"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "1ad572899b8ddefacfaa6efef14ac18405852debabc8f633d4d4913a6001fd87"
     }
   }
