@@ -24,6 +24,30 @@
           "value": "原问涉及一般重数和任意有限维数的乘积迹下界。固定形式化结果已证明第一个因子八份、第二个因子四份的有限维情形，也涵盖奇异的半正定因子。Hägele 的引理 2 可据此推出同一重数的指数迹下界。"
         }
       },
+      "review": {
+        "boundary_cases": "Zero first count, one second letter and dimension one give equality. Singular factors are included. Zero to the zeroth power is one. The second count is positive for the fractional exponent.",
+        "correspondence": {
+          "conclusion": "The trace of the balanced product power multiplied by the positive word count is at most the sum of all ordered word traces, using their real values.",
+          "correspondence": "Spectral existence and basis independence justify the auxiliary data. Word counting and reality of both traces give reversible clearing of the positive denominator.",
+          "definitions": "Finite recursion defines the words, their products and the real trace sum. The power uses unitary diagonalization and the binomial coefficient counts all words.",
+          "hypotheses": "The dimension and second multiplicity are positive integers, the first multiplicity is nonnegative, and the factors are complex positive semidefinite matrices of that dimension. Auxiliary spectral data describe the first matrix with nonnegative real eigenvalues.",
+          "reviewer": "site-review-eW6ZFgp_4hu2DNR26LBGCiPm3lFDGuzvqmKljjdOiEs",
+          "scope": "All admissible multiplicities and positive finite dimensions are quantified. Theorem Two proves the comparison when the second multiplicity is at most two in every size, when the size is at most two for every admissible multiplicity, and in size three with second multiplicity three and first multiplicity three or four.",
+          "source_statement": "For positive semidefinite matrices, Hägele compares the average of all ordered word traces with the trace of the balanced product power. See arXiv:2611.00129v1, Section One, page two, display E."
+        },
+        "dependencies": "Mathlib supplies the matrix operations, trace, semidefiniteness, real power and binomial count. The spectral theorem, trace cyclicity, reversal and subset counting justify the equivalence. The local ComplexOrder scope supplies the complex order for both semidefinite predicates.",
+        "domains": "Natural counts, finite square complex matrices, real eigenvalues and the real fractional exponent.",
+        "evidence": {
+          "audit_sha256": "c7295a134ffc8c98aef31366be7568a79bd714a5224f65955f580d7ac8f4639f",
+          "owner_pull_request": 2,
+          "proposal_sha256": "05b5a504eacf858ae252c87a4cd7f795df27bfbc16f45f51a8a8ad8c25fa5f11"
+        },
+        "nonvacuity": "Each allowed dimension and pair of counts admits zero and identity factors. Every positive semidefinite first matrix has compatible unitary spectral data, including matrices of deficient rank.",
+        "preparer": "site-publication-0308af994035c18567c41d1c3aa5f59fb22c8ca9",
+        "reviewer": "site-review-eW6ZFgp_4hu2DNR26LBGCiPm3lFDGuzvqmKljjdOiEs",
+        "source_sha256": "9d6b75d4033daf587c579e7a4ac5ebaa40ed3294a41fc6a86c6091d814e2c074",
+        "target_digest": "b61df815888ace5c0eaec494c19dd0887e9f085d5c2a94109d303c0bc968289c"
+      },
       "source": {
         "authors": [
           "Daniel Hägele"
@@ -34,7 +58,7 @@
         "revision": "0308af994035c18567c41d1c3aa5f59fb22c8ca9",
         "sha256": "9d6b75d4033daf587c579e7a4ac5ebaa40ed3294a41fc6a86c6091d814e2c074"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "b61df815888ace5c0eaec494c19dd0887e9f085d5c2a94109d303c0bc968289c"
     }
   }

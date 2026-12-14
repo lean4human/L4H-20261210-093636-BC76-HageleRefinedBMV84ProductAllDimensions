@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one, zero first multiplicity and singular factors are included.",
+      "clause": "matrix-domain",
+      "conclusion": "The same pair of factors, dimension and multiplicities occurs on both sides of the comparison.",
+      "definitions": "Fin d indexes square complex matrices. Matrix.PosSemidef expresses Hermitian positive semidefiniteness using the scoped complex order.",
+      "dependencies": "The Hermitian spectral theorem supplies the witnesses. The declaration locally opens Mathlib's ComplexOrder scope for the two semidefiniteness predicates.",
+      "hypotheses": "Both matrices are positive semidefinite. The dimension and second multiplicity are positive. The eigenbasis premises hold for each eligible first matrix by the spectral theorem.",
+      "nonvacuity": "Zero matrices with the identity unitary and all eigenvalues zero meet the premises for every admissible dimension and pair of multiplicities. Suitable spectral data exist for each positive semidefinite first matrix.",
+      "quantifiers": "Every positive integer dimension, nonnegative first multiplicity, positive second multiplicity and pair of matrices is covered. The statement also quantifies over all admissible spectral data for the first matrix.",
+      "scope_and_credit": "Hägele formulates the general product comparison for positive semidefinite matrices. Theorem Two gives sufficient cases for its validity.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "When either count vanishes, the list contains the single word formed entirely from the other letter. Both counts zero gives one empty word.",
+      "clause": "ordered-words",
+      "conclusion": "Induction on the sum of counts partitions the complete word set by its first letter, with disjoint branches and one occurrence of each word.",
+      "definitions": "True labels the first factor and false the second. The recursion prepends either label while decreasing its remaining count.",
+      "dependencies": "Choosing the second-letter positions identifies the word list with the subsets of the prescribed size and gives its binomial cardinality.",
+      "hypotheses": "The comparison uses positive second multiplicity. The enumeration itself handles both counts at zero.",
+      "nonvacuity": "There is a word with all first letters followed by all second letters for every pair of counts.",
+      "quantifiers": "Enumerate words for each pair of natural counts.",
+      "scope_and_credit": "The list enumerates the ordered words in Hägele's Section One, page two, for general multiplicities.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A one-letter word evaluates to its single factor. A word with zero first multiplicity evaluates to the corresponding power of B.",
+      "clause": "word-evaluation",
+      "conclusion": "The recursion gives the source matrix product in word order, mapping the first and second letters to A and B respectively.",
+      "definitions": "The empty word evaluates to the identity and each leading letter contributes its matrix by left multiplication of the evaluated tail.",
+      "dependencies": "Associativity and the matrix identity give the ordered product by induction.",
+      "hypotheses": "Matching sizes make multiplication well-defined, including for the positive semidefinite factors in the comparison.",
+      "nonvacuity": "Evaluation is defined for every enumerated word, including products of singular factors.",
+      "quantifiers": "Every word and every pair of same-size complex matrices can be evaluated.",
+      "scope_and_credit": "This realizes the noncommutative products in the source word sum.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero first multiplicity gives word count one and the single trace of the corresponding power of B.",
+      "clause": "normalized-trace-sum",
+      "conclusion": "Linearity of the real part and reality of the full trace sum identify the Lean sum with the source mean times the word count. Clearing this positive denominator is reversible.",
+      "definitions": "The Lean sum takes the real part of each word trace. The final comparison multiplies the product trace by the binomial word count.",
+      "dependencies": "Binomial counting gives the word count. Reversal conjugates the word traces and permutes the sum.",
+      "hypotheses": "The second multiplicity is at most the total count, so the binomial coefficient is positive.",
+      "nonvacuity": "The normalizing count is positive throughout the target domain.",
+      "quantifiers": "For every admissible pair of counts and factors, sum over the entire list.",
+      "scope_and_credit": "The normalization coincides with the source definition on page two. The coefficient 495 is its eight-and-four specialization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero eigenvalues give zero at positive exponent. At zero exponent all eigenvalues, including zero, give one.",
+      "clause": "spectral-power",
+      "conclusion": "This gives the spectral fractional power, independent of basis because the scalar function acts identically on every vector in each eigenspace.",
+      "definitions": "Real.rpow acts on each real eigenvalue. The results are embedded in the complex numbers and conjugated by the unitary.",
+      "dependencies": "The Hermitian spectral calculus gives basis independence. The power at zero exponent agrees with the convention in Section Three, page four.",
+      "hypotheses": "The two inverse identities and the decomposition equation in the target describe a unitary diagonalization of A with a nonnegative spectrum.",
+      "nonvacuity": "Every positive semidefinite A has the required spectral data, including when A is singular.",
+      "quantifiers": "The construction covers every eligible A, all its unitary diagonalizations with nonnegative eigenvalues and the exponent n divided by m.",
+      "scope_and_credit": "Hägele defines the power via the spectral theorem immediately following display E.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Zero first multiplicity gives equality with the trace of the mth power of B. With one second letter, cyclicity makes every word trace equal to the trace of the nth power of A multiplied by B.",
+      "clause": "product-trace-comparison",
+      "conclusion": "The product trace times the binomial coefficient is at most the ordered word-trace sum. Taking the real values and dividing by the positive coefficient gives display E.",
+      "definitions": "Use the spectral n-over-m power of A multiplied on the right by B, then take the trace after raising the entire product to the natural exponent m.",
+      "dependencies": "The equivalence uses the word cardinality, reality of the traces and the spectral power. The target uses Mathlib definitions.",
+      "hypotheses": "The two factors are complex positive semidefinite of the same size. The spectral data describe A and the second multiplicity is positive.",
+      "nonvacuity": "The spectral theorem supplies the auxiliary premises and the word count is positive. Singular and noncommuting pairs are within the quantification.",
+      "quantifiers": "The comparison ranges over all admissible multiplicities, positive dimensions and factor pairs.",
+      "scope_and_credit": "Hägele states the general comparison on page two. Theorem Two proves specific cases. Lemma Two yields the exponential consequence. The pinned Trureturing theorem proves the eight-and-four product case in every finite dimension.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Cyclicity requires no inverse, so it applies to a singular sandwich and at exponent zero.",
+      "clause": "real-traces",
+      "conclusion": "Taking real parts preserves both real quantities in the source inequality. Linearity allows the real part to be taken before each summand is added.",
+      "definitions": "Reversal pairs conjugate traces in the word sum. The product trace equals the trace of the mth power of the positive semidefinite sandwich using the half exponent.",
+      "dependencies": "The trace is cyclic and the trace of a conjugate transpose is the conjugate trace. The square of the spectral half power is the full spectral power.",
+      "hypotheses": "Hermitian factors give the reversal identity. The spectral half power is Hermitian and its congruence of B is positive semidefinite.",
+      "nonvacuity": "The identities apply to every semidefinite pair, including singular noncommuting pairs.",
+      "quantifiers": "The real comparison applies to every admissible pair and positive second multiplicity.",
+      "scope_and_credit": "The target's real-part comparison faithfully expresses the real quantities in Hägele's product bound.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "05b5a504eacf858ae252c87a4cd7f795df27bfbc16f45f51a8a8ad8c25fa5f11",
+  "repository": "lean4human/L4H-20261210-093636-BC76-HageleRefinedBMV84ProductAllDimensions",
+  "reviewer_operation": "site-review-eW6ZFgp_4hu2DNR26LBGCiPm3lFDGuzvqmKljjdOiEs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The archived first version of Hägele's paper defines the complete word mean and states display E on printed and PDF page two, Section One. The frozen bilingual question asks for the validity of that display over its full domain. The seven clauses cover the matrix and count domain, word enumeration, evaluation, normalization, spectral power, product comparison and reality of the traces. Section Three on page four gives the zero-power convention and treats the conjugate entries of the Hermitian matrix. Theorem Two records proved cases of the product comparison. Section Two, Lemma Two on page three obtains the lower inequality in Equation One from the product comparison on exponential inputs. Section Seven identifies remaining ranges. The pinned Trureturing product_bound84 result supplies the eight-and-four specialization and includes singular factors. The general frozen target quantifies over all admissible multiplicities. Both manuscript languages give the same formulas and hypotheses.",
+  "source_digest": "9d6b75d4033daf587c579e7a4ac5ebaa40ed3294a41fc6a86c6091d814e2c074",
+  "target_id": "proposition"
+}
