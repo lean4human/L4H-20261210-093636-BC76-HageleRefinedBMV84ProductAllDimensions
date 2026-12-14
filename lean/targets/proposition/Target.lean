@@ -29,6 +29,7 @@ noncomputable def hageleBMVSpectralPow {d : ℕ}
   U * Matrix.diagonal (fun i => Complex.ofReal (Real.rpow (a i) r)) *
     Matrix.conjTranspose U
 
+open scoped ComplexOrder in
 /-- Hägele's product trace comparison E_{n,m} for all admissible parameters. -/
 def wishpool_target_prop : Prop :=
   ∀ (d n m : ℕ) (A B U : Matrix (Fin d) (Fin d) ℂ) (a : Fin d → ℝ),
