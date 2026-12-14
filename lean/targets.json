@@ -31,11 +31,11 @@
         "locator": "Section 1, printed and PDF page 2, general product trace comparison.",
         "path": "README.md",
         "prior_credit": "Daniel Hägele proves several low degree and low dimension cases. Trureturing verifies the two multiplicities eight and four in arbitrary dimensions.",
-        "revision": "f800198c2ade9f557092f1cd0d9a9612dc0684b6",
-        "sha256": "319c9c28d6b3b20e6f597328a2ccf41074cea6c878424e2d8ad54aea5b3f3d40"
+        "revision": "0308af994035c18567c41d1c3aa5f59fb22c8ca9",
+        "sha256": "9d6b75d4033daf587c579e7a4ac5ebaa40ed3294a41fc6a86c6091d814e2c074"
       },
       "state": "preparing",
-      "target_digest": "1ad572899b8ddefacfaa6efef14ac18405852debabc8f633d4d4913a6001fd87"
+      "target_digest": "b61df815888ace5c0eaec494c19dd0887e9f085d5c2a94109d303c0bc968289c"
     }
   }
 }
